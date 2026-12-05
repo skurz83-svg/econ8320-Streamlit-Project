@@ -1,0 +1,17 @@
+series_id,label,group,measure,units,source_program,seasonal
+CES0000000001,Total nonfarm employment,headline,employment,thousands of persons,CES,SA
+LNS14000000,Unemployment rate,headline,unemployment_rate,percent,CPS,SA
+LNU03000000,Unemployed - total,total,unemployed,thousands of persons,CPS,NSA
+LNU01000000,Civilian labor force - total,total,labor_force,thousands of persons,CPS,NSA
+LNU03000001,Unemployed - men,men,unemployed,thousands of persons,CPS,NSA
+LNU01000001,Civilian labor force - men,men,labor_force,thousands of persons,CPS,NSA
+LNU03000002,Unemployed - women,women,unemployed,thousands of persons,CPS,NSA
+LNU01000002,Civilian labor force - women,women,labor_force,thousands of persons,CPS,NSA
+LNU03000003,Unemployed - White,white,unemployed,thousands of persons,CPS,NSA
+LNU01000003,Civilian labor force - White,white,labor_force,thousands of persons,CPS,NSA
+LNU03000006,Unemployed - Black,black,unemployed,thousands of persons,CPS,NSA
+LNU01000006,Civilian labor force - Black,black,labor_force,thousands of persons,CPS,NSA
+LNU03032183,Unemployed - Asian,asian,unemployed,thousands of persons,CPS,NSA
+LNU01032183,Civilian labor force - Asian,asian,labor_force,thousands of persons,CPS,NSA
+LNU03000009,Unemployed - Hispanic,hispanic,unemployed,thousands of persons,CPS,NSA
+LNU01000009,Civilian labor force - Hispanic,hispanic,labor_force,thousands of persons,CPS,NSA
