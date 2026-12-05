@@ -79,8 +79,9 @@ CES0000000001,2026-05-01,158861.0,thousands of persons,CES
 CES0000000001,2026-06-01,158892.0,thousands of persons,CES
 CES0000000001,2026-07-01,158882.0,thousands of persons,CES
 CES0000000001,2026-08-01,159068.0,thousands of persons,CES
-CES0000000001,2026-09-01,159128.0,thousands of persons,CES
-CES0000000001,2026-10-01,159293.0,thousands of persons,CES
+CES0000000001,2026-09-01,159071.0,thousands of persons,CES
+CES0000000001,2026-10-01,159215.0,thousands of persons,CES
+CES0000000001,2026-11-01,159209.0,thousands of persons,CES
 LNS14000000,2020-01-01,3.6,percent,CPS
 LNS14000000,2020-02-01,3.5,percent,CPS
 LNS14000000,2020-03-01,4.4,percent,CPS
@@ -163,6 +164,7 @@ LNS14000000,2026-07-01,4.1,percent,CPS
 LNS14000000,2026-08-01,4.1,percent,CPS
 LNS14000000,2026-09-01,4.2,percent,CPS
 LNS14000000,2026-10-01,4.1,percent,CPS
+LNS14000000,2026-11-01,4.0,percent,CPS
 LNU01000000,2020-01-01,163497.0,thousands of persons,CPS
 LNU01000000,2020-02-01,164235.0,thousands of persons,CPS
 LNU01000000,2020-03-01,162537.0,thousands of persons,CPS
@@ -245,6 +247,7 @@ LNU01000000,2026-07-01,170235.0,thousands of persons,CPS
 LNU01000000,2026-08-01,170048.0,thousands of persons,CPS
 LNU01000000,2026-09-01,170298.0,thousands of persons,CPS
 LNU01000000,2026-10-01,170906.0,thousands of persons,CPS
+LNU01000000,2026-11-01,170440.0,thousands of persons,CPS
 LNU01000001,2020-01-01,86331.0,thousands of persons,CPS
 LNU01000001,2020-02-01,86597.0,thousands of persons,CPS
 LNU01000001,2020-03-01,85914.0,thousands of persons,CPS
@@ -327,6 +330,7 @@ LNU01000001,2026-07-01,89680.0,thousands of persons,CPS
 LNU01000001,2026-08-01,89604.0,thousands of persons,CPS
 LNU01000001,2026-09-01,89356.0,thousands of persons,CPS
 LNU01000001,2026-10-01,89496.0,thousands of persons,CPS
+LNU01000001,2026-11-01,89250.0,thousands of persons,CPS
 LNU01000002,2020-01-01,77167.0,thousands of persons,CPS
 LNU01000002,2020-02-01,77638.0,thousands of persons,CPS
 LNU01000002,2020-03-01,76623.0,thousands of persons,CPS
@@ -409,6 +413,7 @@ LNU01000002,2026-07-01,80555.0,thousands of persons,CPS
 LNU01000002,2026-08-01,80444.0,thousands of persons,CPS
 LNU01000002,2026-09-01,80942.0,thousands of persons,CPS
 LNU01000002,2026-10-01,81411.0,thousands of persons,CPS
+LNU01000002,2026-11-01,81191.0,thousands of persons,CPS
 LNU01000003,2020-01-01,126487.0,thousands of persons,CPS
 LNU01000003,2020-02-01,126954.0,thousands of persons,CPS
 LNU01000003,2020-03-01,125761.0,thousands of persons,CPS
@@ -491,6 +496,7 @@ LNU01000003,2026-07-01,123822.0,thousands of persons,CPS
 LNU01000003,2026-08-01,123619.0,thousands of persons,CPS
 LNU01000003,2026-09-01,123650.0,thousands of persons,CPS
 LNU01000003,2026-10-01,124083.0,thousands of persons,CPS
+LNU01000003,2026-11-01,123688.0,thousands of persons,CPS
 LNU01000006,2020-01-01,20702.0,thousands of persons,CPS
 LNU01000006,2020-02-01,20833.0,thousands of persons,CPS
 LNU01000006,2020-03-01,20455.0,thousands of persons,CPS
@@ -573,6 +579,7 @@ LNU01000006,2026-07-01,21922.0,thousands of persons,CPS
 LNU01000006,2026-08-01,21910.0,thousands of persons,CPS
 LNU01000006,2026-09-01,22140.0,thousands of persons,CPS
 LNU01000006,2026-10-01,22160.0,thousands of persons,CPS
+LNU01000006,2026-11-01,22259.0,thousands of persons,CPS
 LNU01000009,2020-01-01,29572.0,thousands of persons,CPS
 LNU01000009,2020-02-01,29750.0,thousands of persons,CPS
 LNU01000009,2020-03-01,29372.0,thousands of persons,CPS
@@ -655,6 +662,7 @@ LNU01000009,2026-07-01,35278.0,thousands of persons,CPS
 LNU01000009,2026-08-01,35688.0,thousands of persons,CPS
 LNU01000009,2026-09-01,36117.0,thousands of persons,CPS
 LNU01000009,2026-10-01,36156.0,thousands of persons,CPS
+LNU01000009,2026-11-01,35985.0,thousands of persons,CPS
 LNU01032183,2020-01-01,10259.0,thousands of persons,CPS
 LNU01032183,2020-02-01,10596.0,thousands of persons,CPS
 LNU01032183,2020-03-01,10486.0,thousands of persons,CPS
@@ -737,6 +745,7 @@ LNU01032183,2026-07-01,13507.0,thousands of persons,CPS
 LNU01032183,2026-08-01,13510.0,thousands of persons,CPS
 LNU01032183,2026-09-01,13787.0,thousands of persons,CPS
 LNU01032183,2026-10-01,13733.0,thousands of persons,CPS
+LNU01032183,2026-11-01,14033.0,thousands of persons,CPS
 LNU03000000,2020-01-01,6504.0,thousands of persons,CPS
 LNU03000000,2020-02-01,6218.0,thousands of persons,CPS
 LNU03000000,2020-03-01,7370.0,thousands of persons,CPS
@@ -819,6 +828,7 @@ LNU03000000,2026-07-01,7435.0,thousands of persons,CPS
 LNU03000000,2026-08-01,7381.0,thousands of persons,CPS
 LNU03000000,2026-09-01,6859.0,thousands of persons,CPS
 LNU03000000,2026-10-01,6724.0,thousands of persons,CPS
+LNU03000000,2026-11-01,6447.0,thousands of persons,CPS
 LNU03000001,2020-01-01,3629.0,thousands of persons,CPS
 LNU03000001,2020-02-01,3549.0,thousands of persons,CPS
 LNU03000001,2020-03-01,4120.0,thousands of persons,CPS
@@ -901,6 +911,7 @@ LNU03000001,2026-07-01,3782.0,thousands of persons,CPS
 LNU03000001,2026-08-01,3870.0,thousands of persons,CPS
 LNU03000001,2026-09-01,3627.0,thousands of persons,CPS
 LNU03000001,2026-10-01,3533.0,thousands of persons,CPS
+LNU03000001,2026-11-01,3352.0,thousands of persons,CPS
 LNU03000002,2020-01-01,2874.0,thousands of persons,CPS
 LNU03000002,2020-02-01,2668.0,thousands of persons,CPS
 LNU03000002,2020-03-01,3250.0,thousands of persons,CPS
@@ -983,6 +994,7 @@ LNU03000002,2026-07-01,3653.0,thousands of persons,CPS
 LNU03000002,2026-08-01,3511.0,thousands of persons,CPS
 LNU03000002,2026-09-01,3232.0,thousands of persons,CPS
 LNU03000002,2026-10-01,3191.0,thousands of persons,CPS
+LNU03000002,2026-11-01,3095.0,thousands of persons,CPS
 LNU03000003,2020-01-01,4429.0,thousands of persons,CPS
 LNU03000003,2020-02-01,4285.0,thousands of persons,CPS
 LNU03000003,2020-03-01,5101.0,thousands of persons,CPS
@@ -1065,6 +1077,7 @@ LNU03000003,2026-07-01,4766.0,thousands of persons,CPS
 LNU03000003,2026-08-01,4846.0,thousands of persons,CPS
 LNU03000003,2026-09-01,4246.0,thousands of persons,CPS
 LNU03000003,2026-10-01,4227.0,thousands of persons,CPS
+LNU03000003,2026-11-01,3937.0,thousands of persons,CPS
 LNU03000006,2020-01-01,1375.0,thousands of persons,CPS
 LNU03000006,2020-02-01,1303.0,thousands of persons,CPS
 LNU03000006,2020-03-01,1438.0,thousands of persons,CPS
@@ -1147,6 +1160,7 @@ LNU03000006,2026-07-01,1495.0,thousands of persons,CPS
 LNU03000006,2026-08-01,1397.0,thousands of persons,CPS
 LNU03000006,2026-09-01,1513.0,thousands of persons,CPS
 LNU03000006,2026-10-01,1457.0,thousands of persons,CPS
+LNU03000006,2026-11-01,1394.0,thousands of persons,CPS
 LNU03000009,2020-01-01,1506.0,thousands of persons,CPS
 LNU03000009,2020-02-01,1438.0,thousands of persons,CPS
 LNU03000009,2020-03-01,1841.0,thousands of persons,CPS
@@ -1229,6 +1243,7 @@ LNU03000009,2026-07-01,1659.0,thousands of persons,CPS
 LNU03000009,2026-08-01,1782.0,thousands of persons,CPS
 LNU03000009,2026-09-01,1634.0,thousands of persons,CPS
 LNU03000009,2026-10-01,1612.0,thousands of persons,CPS
+LNU03000009,2026-11-01,1514.0,thousands of persons,CPS
 LNU03032183,2020-01-01,327.0,thousands of persons,CPS
 LNU03032183,2020-02-01,268.0,thousands of persons,CPS
 LNU03032183,2020-03-01,428.0,thousands of persons,CPS
@@ -1311,3 +1326,4 @@ LNU03032183,2026-07-01,560.0,thousands of persons,CPS
 LNU03032183,2026-08-01,452.0,thousands of persons,CPS
 LNU03032183,2026-09-01,395.0,thousands of persons,CPS
 LNU03032183,2026-10-01,386.0,thousands of persons,CPS
+LNU03032183,2026-11-01,479.0,thousands of persons,CPS
