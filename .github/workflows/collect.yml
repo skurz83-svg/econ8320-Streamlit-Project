@@ -7,6 +7,10 @@ on:
         description: "First year to pull (leave blank for the recent window)"
         default: ""
 
+concurrency:
+  group: collect-bls
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
