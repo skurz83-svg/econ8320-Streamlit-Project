@@ -51,8 +51,9 @@ def fetch_range(series_ids, start_year, end_year, api_key=None):
     return pd.concat(frames, ignore_index=True)
 
 
-def main(start_year=2020, end_year=None):
+def main(start_year=None, end_year=None):
     end_year = end_year or date.today().year
+    start_year = start_year or end_year - 2      # default: a recent window
     registry = pd.read_csv(ROOT / "src" / "registry.csv", dtype=str)
     ids = registry["series_id"].tolist()
     api_key = os.environ.get("BLS_API_KEY")   # optional
@@ -64,15 +65,20 @@ def main(start_year=2020, end_year=None):
         raise RuntimeError(f"No data returned for: {sorted(missing)}")
 
     df = df.merge(registry[["series_id", "units", "source_program"]], on="series_id")
-    df = df.drop_duplicates(["series_id", "date"]).sort_values(["series_id", "date"])
 
     out = ROOT / "data" / "bls_data.csv"
     out.parent.mkdir(exist_ok=True)
+    if out.exists():
+        old = pd.read_csv(out, parse_dates=["date"], dtype={"series_id": str})
+        df = pd.concat([old, df], ignore_index=True)
+    # new pulls win over stored values, so BLS revisions flow through
+    df = df.drop_duplicates(["series_id", "date"], keep="last").sort_values(["series_id", "date"])
+
     df.to_csv(out, index=False)
     print(f"Saved {len(df)} rows to {out}")
     print(df.groupby("series_id")["date"].agg(["count", "min", "max"]))
 
 
 if __name__ == "__main__":
-    start = int(sys.argv[1]) if len(sys.argv) > 1 else 2020
+    start = int(sys.argv[1]) if len(sys.argv) > 1 else None
     main(start_year=start)

@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       start_year:
-        description: "First year to pull"
-        default: "2020"
+        description: "First year to pull (leave blank for the recent window)"
+        default: ""
 
 permissions:
   contents: write
@@ -23,6 +23,7 @@ jobs:
       - run: python src/collect.py ${{ inputs.start_year }}
         env:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+      - run: python src/clean.py
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
