@@ -1,6 +1,8 @@
 name: Collect BLS data
 
 on:
+  schedule:
+    - cron: "0 14 1-14 * *"
   workflow_dispatch:
     inputs:
       start_year:
