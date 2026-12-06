@@ -41,16 +41,28 @@ def decompose(levels, total, tab):
 
         prev = g[["rate", "share", "contribution"]].shift(12)   # same month, prior year
         g["yoy_change"] = g["contribution"] - prev["contribution"]
+        g["rate_yoy"] = g["rate"] - prev["rate"]
+        g["headline_yoy"] = headline - headline.shift(12)
+
         # midpoint weights, so rate + composition equals the change exactly
         g["rate_effect"] = (g["rate"] - prev["rate"]) * (g["share"] + prev["share"]) / 2
         g["composition_effect"] = (g["share"] - prev["share"]) * (g["rate"] + prev["rate"]) / 2
+
+        # proportional-impact measures
+        s_bar = (g["share"] + prev["share"]) / 2
+        g["excess_impact"] = g["yoy_change"] - s_bar * g["headline_yoy"]
+        g["share_of_change"] = (g["yoy_change"] / g["headline_yoy"]).where(
+            g["headline_yoy"].abs() >= 0.005   # blank when the overall change is under 0.5 points
+        )
+        g["rate_rel_yoy"] = g["rate"] / prev["rate"] - 1
+        g["headline_rel_yoy"] = g["headline_rate_nsa"] / g["headline_rate_nsa"].shift(12) - 1
         frames.append(g)
     return pd.concat(frames)
 
 
 def validate(out, total, tab):
     headline = total["unemployed"] / total["labor_force"]
-    cols = ["contribution", "yoy_change", "rate_effect", "composition_effect"]
+    cols = ["contribution", "yoy_change", "rate_effect", "composition_effect","excess_impact"]
     sums = out.groupby(level=0)[cols].sum(min_count=1)
 
     ok = sums["contribution"].notna()
@@ -64,6 +76,8 @@ def validate(out, total, tab):
         (sums["rate_effect"] + sums["composition_effect"])[ok], sums.loc[ok, "yoy_change"], atol=1e-12
     ), tab
 
+    ok2 = sums["excess_impact"].notna()
+    assert np.allclose(sums.loc[ok2, "excess_impact"], 0, atol=5e-5), tab
 
 def main():
     df = pd.read_csv(ROOT / "data" / "bls_data.csv", parse_dates=["date"])
